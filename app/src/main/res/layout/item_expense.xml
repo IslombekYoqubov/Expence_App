@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="8dp">
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    app:cardBackgroundColor="#FF9800"
+    app:cardCornerRadius="24dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/item_img_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:tint="@color/black"
+        android:src="@drawable/ic_launch"/>
+</com.google.android.material.card.MaterialCardView>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Snacks"
+        android:id="@+id/tvDesc"
+        android:textColor="@color/black"
+        android:fontFamily="@font/tinos_bold"
+        android:textSize="18sp"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="30 000 so`m"
+        android:id="@+id/tvAmount"
+        android:textColor="@color/black"
+        android:fontFamily="@font/tinos_bold_italic"
+        android:textSize="16sp"
+        android:layout_marginStart="8dp" />
+</LinearLayout>

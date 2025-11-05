@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashScreen">
+    <fragment
+        android:id="@+id/homeScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.home.HomeScreen"
+        android:label="HomeScreen" >
+        <action
+            android:id="@+id/action_homeScreen_to_editScreen2"
+            app:destination="@id/editScreen" />
+        <action
+            app:popUpTo="@id/homeScreen"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_homeScreen_to_loginScreen"
+            app:destination="@id/loginScreen" />
+        <action
+            android:id="@+id/action_homeScreen_to_addScreen"
+            app:destination="@id/addScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.ProfileScreen"
+        android:label="ProfileScreen" />
+    <fragment
+        android:id="@+id/addScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.add_screen.AddScreen"
+        android:label="AddScreen" />
+    <fragment
+        android:id="@+id/statisticsScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.StatisticsScreen"
+        android:label="StatisticsScreen" />
+    <fragment
+        android:id="@+id/registerScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.register.RegisterScreen"
+        android:label="RegisterScreen" >
+        <action
+            app:popUpTo="@id/registerScreen"
+            app:popUpToInclusive="false"
+            android:id="@+id/action_registerScreen_to_loginScreen"
+            app:destination="@id/loginScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/loginScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.login.LoginScreen"
+        android:label="LoginScreen" >
+        <action
+            app:popUpTo="@id/loginScreen"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_loginScreen_to_registerScreen"
+            app:destination="@id/registerScreen" />
+        <action
+            app:popUpTo="@id/loginScreen"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_loginScreen_to_homeScreen"
+            app:destination="@id/homeScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/splashScreen"
+        android:name="uz.gita.expenceapp.presentation.splash.SplashScreen"
+        android:label="SplashScreen" >
+        <action
+            app:popUpTo="@id/splashScreen"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_splashScreen_to_registerScreen"
+            app:destination="@id/registerScreen" />
+        <action
+            app:popUpTo="@id/splashScreen"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_splashScreen_to_homeScreen"
+            app:destination="@id/homeScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/editScreen"
+        android:name="uz.gita.expenceapp.presentation.screens.edit.EditScreen"
+        android:label="EditScreen" >
+        <argument
+            android:name="expense"
+            app:argType="uz.gita.expenceapp.domain.param.expenses.ExpenseParam" />
+    </fragment>
+</navigation>

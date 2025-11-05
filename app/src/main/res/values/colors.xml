@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="checkBoxColor">#2196F3</color>
+    <color name="blue">#2196F3</color>
+    <color name="screens_bg">#16324f</color>
+    <color name="bar_color">#13293d</color>
+    <color name="icons_color">#F5F5F5</color>
+</resources>
